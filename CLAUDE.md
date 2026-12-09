@@ -28,6 +28,7 @@
 4. בסוף עבודה: commit ו-push, אחרת התוצר אובד עם סגירת הסשן.
 
 ## כלים בסביבה
+- לפני עבודה על XER / MPP / גרפים, אם חסר: `pip install -q xerparser mpxj matplotlib` (כחצי דקה).
 - XER: `xerparser` (Python). MPP/XML של MS Project: `mpxj` (דורש Java, מותקן).
 - Excel: `openpyxl`, `xlsxwriter`, `pandas`. Word: `python-docx` עם RTL תקין (bidi). PDF: `pdfplumber`, `pypdf`.
 - גרפים: `matplotlib`. המרה ל-PDF: LibreOffice.
